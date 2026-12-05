@@ -1,0 +1,137 @@
+
+.career-page {
+  width: 100%;
+  background: #fff;
+}
+
+/* Career Banner */
+.career-banner {
+  background: linear-gradient(135deg, #762D83, #4D246E);
+  padding: 65px 20px;
+  text-align: center;
+  color: #fff;
+}
+
+.career-banner h1 {
+  color: #fff;
+  font-size: 38px;
+  margin-bottom: 10px;
+}
+
+.career-banner p {
+  color: #fff;
+}
+
+/* Career Content */
+.career-content {
+  padding-top: 60px;
+  padding-bottom: 70px;
+}
+
+.career-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.career-heading span {
+  color: #762D83;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.career-heading h2 {
+  color: #4D246E;
+  font-size: 30px;
+  margin: 12px 0;
+}
+
+.career-heading p {
+  color: #555;
+  line-height: 1.8;
+}
+
+/* Benefits Cards */
+.career-benefits {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  margin-bottom: 55px;
+}
+
+.career-card {
+  background: #F7F2F9;
+  border: 1px solid #eaddec;
+  border-bottom: 4px solid #762D83;
+  border-radius: 12px;
+  padding: 35px 22px;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.career-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(76, 36, 110, 0.15);
+}
+
+.career-card svg {
+  color: #762D83;
+  font-size: 38px;
+  margin-bottom: 18px;
+}
+
+.career-card h3 {
+  color: #4D246E;
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.career-card p {
+  color: #555;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* Career Message */
+.career-message {
+  text-align: center;
+  background: #F7F2F9;
+  padding: 45px 20px;
+  border-radius: 12px;
+}
+
+.career-message h2 {
+  color: #4D246E;
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.career-message p {
+  color: #555;
+  margin-bottom: 22px;
+}
+
+.career-message a {
+  display: inline-block;
+  background: #762D83;
+  color: #fff;
+  padding: 12px 28px;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.career-message a:hover {
+  background: #FFC857;
+  color: #4D246E;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .career-benefits {
+    grid-template-columns: 1fr;
+  }
+
+  .career-heading h2 {
+    font-size: 24px;
+  }
+}

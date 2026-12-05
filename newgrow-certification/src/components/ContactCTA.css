@@ -1,0 +1,159 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+.cta {
+  --cta-purple: #4b2e83;
+  --cta-text: #12295a;
+  --cta-green: #7ab51d;
+
+  display: flex;
+  justify-content: center;
+  padding: 80px 20px;
+  font-family: "Poppins", sans-serif;
+  /* background photo: public/images/contact-bg.jpg (na ho to halka gradient dikhega) */
+  background:
+    linear-gradient(rgba(246, 245, 251, 0.55), rgba(246, 245, 251, 0.55)),
+    url("/images/contact-bg.jpg") center / cover no-repeat;
+  background-color: #ece9f6;
+}
+
+/* Beech wala safed oval */
+.cta-oval {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+  max-width: 1000px;
+  padding: 60px 70px;
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 50% / 40%;
+  color: var(--cta-text);
+}
+
+.cta-icon {
+  font-size: 3.6rem;
+  color: var(--cta-purple);
+  margin-bottom: 18px;
+}
+
+.cta-small {
+  font-size: 1.3rem;
+}
+
+.cta-title {
+  margin: 0 0 22px;
+  font-size: clamp(2.6rem, 7vw, 5rem);
+  font-weight: 600;
+  letter-spacing: 1px;
+  line-height: 1.1;
+  color: var(--cta-text);
+}
+
+.cta-address {
+  margin: 0 0 18px;
+  max-width: 560px;
+  font-size: 1.3rem;
+  line-height: 1.7;
+}
+
+.cta-contact {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 20px;
+  margin-bottom: 28px;
+}
+
+.cta-contact a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.5rem;
+  color: var(--cta-text);
+  text-decoration: none;
+}
+
+.cta-contact a svg {
+  color: var(--cta-green);
+  font-size: 1.2rem;
+}
+
+.cta-contact a:hover {
+  color: var(--cta-purple);
+}
+
+.cta-divider {
+  width: 1px;
+  height: 34px;
+  background: #d5d2e4;
+}
+
+.cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 50px;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--cta-text);
+  background: #fff;
+  border-radius: 50px;
+  text-decoration: none;
+  box-shadow: 0 8px 26px rgba(42, 26, 77, 0.12);
+  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.cta-btn:hover {
+  color: #fff;
+  background: var(--cta-purple);
+  transform: translateY(-2px);
+}
+
+.cta a:focus-visible {
+  outline: 3px solid var(--cta-green);
+  outline-offset: 3px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 992px) {
+  .cta-oval {
+    padding: 50px 40px;
+    border-radius: 120px;
+  }
+  .cta-contact a {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .cta {
+    padding: 50px 14px;
+  }
+  .cta-oval {
+    padding: 40px 20px;
+    border-radius: 40px;
+  }
+  .cta-address {
+    font-size: 1.05rem;
+  }
+  .cta-contact a {
+    font-size: 1.05rem;
+  }
+  .cta-divider {
+    display: none;
+  }
+  .cta-btn {
+    padding: 14px 34px;
+    font-size: 1.05rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cta-btn {
+    transition: none;
+  }
+  .cta-btn:hover {
+    transform: none;
+  }
+}

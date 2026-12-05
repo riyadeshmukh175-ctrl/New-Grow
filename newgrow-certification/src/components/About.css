@@ -1,0 +1,194 @@
+/* ABOUT PAGE */
+.about-page {
+  width: 100%;
+  background: #fff;
+}
+
+/* PAGE BANNER */
+.about-banner {
+  background: linear-gradient(135deg, #762D83, #4D246E);
+  padding: 65px 20px;
+  text-align: center;
+  color: white;
+}
+
+.about-banner h1 {
+  color: #fff;
+  font-size: 38px;
+  margin-bottom: 10px;
+}
+
+.about-banner p {
+  color: #fff;
+  font-size: 16px;
+}
+
+/* ABOUT CONTENT */
+.about-content {
+  padding-top: 65px;
+  padding-bottom: 55px;
+}
+
+.about-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.about-heading span {
+  color: #762D83;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.about-heading h2 {
+  color: #4D246E;
+  font-size: 32px;
+  margin-top: 12px;
+}
+
+.about-line {
+  width: 75px;
+  height: 4px;
+  background: #FFC857;
+  margin: 15px auto;
+  border-radius: 5px;
+}
+
+.about-content p {
+  color: #444;
+  font-size: 16px;
+  line-height: 1.9;
+  text-align: justify;
+  margin-bottom: 18px;
+}
+
+/* AWARDS */
+.awards-section {
+  background: #F7F2F9;
+  padding: 45px 20px;
+  text-align: center;
+}
+
+.awards-heading svg {
+  color: #762D83;
+  font-size: 35px;
+  margin-bottom: 10px;
+}
+
+.awards-heading h2 {
+  color: #4D246E;
+  font-size: 28px;
+}
+
+.awards-section p {
+  color: #444;
+  font-size: 16px;
+}
+
+/* INFORMATION CARDS */
+.about-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+  padding-top: 55px;
+  padding-bottom: 65px;
+}
+
+.about-card {
+  background: #fff;
+  border: 1px solid #eaddec;
+  border-bottom: 4px solid #762D83;
+  border-radius: 12px;
+  padding: 35px 25px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(76, 36, 110, 0.10);
+  transition: 0.3s ease;
+}
+
+.about-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 28px rgba(76, 36, 110, 0.18);
+}
+
+.card-icon {
+  width: 70px;
+  height: 70px;
+  background: #F7F2F9;
+  color: #762D83;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  font-size: 30px;
+}
+
+.about-card h3 {
+  color: #4D246E;
+  font-size: 21px;
+  margin-bottom: 22px;
+  min-height: 52px;
+}
+
+.about-btn {
+  display: inline-block;
+  background: #762D83;
+  color: #fff;
+  padding: 11px 25px;
+  border-radius: 5px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.about-btn:hover {
+  background: #FFC857;
+  color: #4D246E;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+  .about-cards {
+    grid-template-columns: 1fr;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .about-heading h2 {
+    font-size: 25px;
+  }
+
+  .about-card h3 {
+    min-height: auto;
+  }
+}
+
+.banner-text {
+  text-align: left;
+}
+
+.banner-img {
+  max-width: 100%;
+  max-height: 250px;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+.about-img {
+  width: 100%;
+  max-width: 320px;
+  /* is number se size control hoga */
+  height: auto;
+  max-height: 420px;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+  margin: 0 auto;
+  /* column ke beech me rakhega */
+}
+
+@media (max-width: 767px) {
+  .banner-text {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+}

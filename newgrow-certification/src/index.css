@@ -1,0 +1,55 @@
+
+/* GLOBAL RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #333333;
+  overflow-x: hidden;
+}
+
+/* COMMON COLORS */
+:root {
+  --primary-purple: #762D83;
+  --dark-purple: #4D246E;
+  --light-purple: #F7F2F9;
+  --accent-gold: #FFC857;
+  --white: #ffffff;
+}
+
+/* COMMON BUTTON */
+button {
+  cursor: pointer;
+}
+
+/* LINKS */
+a {
+  text-decoration: none;
+}
+
+/* IMAGES */
+img {
+  max-width: 100%;
+}
+
+/* SELECTION */
+::selection {
+  background: #762D83;
+  color: #ffffff;
+}

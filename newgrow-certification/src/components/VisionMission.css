@@ -1,0 +1,169 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+/* ===== Banner ===== */
+.vm-banner {
+  position: relative;
+  min-height: 390px;
+  display: flex;
+  align-items: center;
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  /* apni banner image yahan lagao: src/assets/vm-banner.jpg */
+  background:
+    linear-gradient(90deg, rgba(25, 15, 50, 0.95) 0%, rgba(25, 15, 50, 0.7) 50%, rgba(25, 15, 50, 0.35) 100%),
+    url("../assets/vm-banner.jpg") center / cover no-repeat;
+  background-color: #1d1236;
+}
+
+.vm-banner-inner {
+  padding: 0 0 0 100px;
+  border-left: 6px solid #1f3a64;
+  margin-left: 70px;
+  padding-left: 30px;
+}
+
+.vm-banner h1 {
+  font-size: clamp(2.2rem, 6vw, 5rem);
+  font-weight: 600;
+  margin: 0 0 10px;
+  line-height: 1.1;
+}
+
+.vm-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 1.25rem;
+  margin: 0;
+}
+
+.vm-breadcrumb a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.vm-breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.vm-chevron {
+  font-size: 1.8rem;
+  line-height: 1;
+}
+
+/* ===== Mission / Vision ===== */
+.vm-content {
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  padding: 90px 0 30px;
+}
+
+.vm-block {
+  margin-bottom: 70px;
+}
+
+.vm-block h2 {
+  font-size: clamp(2.2rem, 4vw, 3.4rem);
+  font-weight: 600;
+  color: #12295a;
+  margin-bottom: 30px;
+}
+
+.vm-block p {
+  font-size: clamp(1.1rem, 2vw, 1.9rem);
+  color: #12295a;
+  max-width: 1700px;
+  margin: 0 auto 35px;
+  line-height: 1.6;
+}
+
+/* dots separator */
+.vm-dots {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.vm-dots span {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #1a1a2e;
+}
+
+.vm-dots span.active {
+  width: 17px;
+  height: 17px;
+  background: #1f3a64;
+}
+
+/* ===== Info cards ===== */
+.vm-cards-wrap {
+  position: relative;
+  padding: 20px 0 0;
+  font-family: "Poppins", sans-serif;
+  /* neeche dark strip jo cards ke peeche aadha dikhti hai */
+  background: linear-gradient(to bottom, #fff 0, #fff 50%, #1d1236 50%, #1d1236 100%);
+}
+
+.vm-card {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  background: #fff;
+  padding: 45px 40px;
+  height: 100%;
+  min-height: 240px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+}
+
+.vm-card-icon {
+  font-size: 4.5rem;
+  color: #1f3a64;
+  flex-shrink: 0;
+}
+
+.vm-card h3 {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #12295a;
+  margin-bottom: 10px;
+}
+
+.vm-readmore {
+  color: #7ab51d;
+  font-size: 1.5rem;
+  text-decoration: none;
+}
+
+.vm-readmore:hover {
+  color: #5f9114;
+  text-decoration: underline;
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 768px) {
+  .vm-banner {
+    min-height: 260px;
+  }
+  .vm-banner-inner {
+    margin-left: 20px;
+    padding-left: 18px;
+  }
+  .vm-content {
+    padding-top: 50px;
+  }
+  .vm-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 20px;
+    gap: 15px;
+  }
+  .vm-card h3 {
+    font-size: 1.3rem;
+  }
+  .vm-readmore {
+    font-size: 1.1rem;
+  }
+}

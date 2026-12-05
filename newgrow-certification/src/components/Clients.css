@@ -1,0 +1,152 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+.cl-page {
+  --cl-purple: #4b2e83;
+  --cl-green: #7ab51d;
+  --cl-text: #12295a;
+
+  font-family: "Poppins", sans-serif;
+  background: #f6f5fb;
+  color: var(--cl-text);
+}
+
+/* ===== Heading ===== */
+.cl-content {
+  padding: 80px 15px 60px;
+}
+
+.cl-heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.cl-heading h2 {
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  font-weight: 600;
+  margin: 0;
+}
+
+.cl-line {
+  width: 80px;
+  height: 4px;
+  background: var(--cl-green);
+  border-radius: 2px;
+  margin: 16px auto 0;
+}
+
+/* ===== Client card ===== */
+.cl-client {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  height: 100%;
+  min-height: 92px;
+  padding: 18px 20px;
+  background: #fff;
+  border-left: 4px solid var(--cl-purple);
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(42, 26, 77, 0.07);
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cl-client:hover {
+  transform: translateY(-4px);
+  border-left-color: var(--cl-green);
+  box-shadow: 0 10px 26px rgba(42, 26, 77, 0.14);
+}
+
+.cl-client__icon {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  color: #fff;
+  background: var(--cl-purple);
+  border-radius: 50%;
+}
+
+.cl-client:hover .cl-client__icon {
+  background: var(--cl-green);
+}
+
+.cl-client__name {
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--cl-text);
+}
+
+.cl-note {
+  text-align: center;
+  margin: 50px 0 0;
+  font-size: 1.15rem;
+  color: #5b5b72;
+}
+
+/* ===== Info cards ===== */
+.cl-cards-wrap {
+  padding: 20px 0 0;
+  background: linear-gradient(to bottom, #f6f5fb 0, #f6f5fb 50%, #1d1236 50%, #1d1236 100%);
+}
+
+.cl-card {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  height: 100%;
+  min-height: 220px;
+  padding: 40px;
+  background: #fff;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+}
+
+.cl-card__icon {
+  font-size: 4rem;
+  color: var(--cl-purple);
+  flex-shrink: 0;
+}
+
+.cl-card h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--cl-text);
+  margin: 0 0 10px;
+}
+
+.cl-readmore {
+  font-size: 1.25rem;
+  color: var(--cl-green);
+  text-decoration: none;
+}
+
+.cl-readmore:hover {
+  color: #5f9114;
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .cl-content {
+    padding: 50px 12px 40px;
+  }
+  .cl-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 20px;
+    gap: 14px;
+  }
+  .cl-card h3 {
+    font-size: 1.25rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cl-client {
+    transition: none;
+  }
+  .cl-client:hover {
+    transform: none;
+  }
+}

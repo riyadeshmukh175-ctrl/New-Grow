@@ -1,0 +1,244 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@600;800&display=swap");
+
+/* TOP HEADER */
+.top-header {
+  width: 100%;
+  background: linear-gradient(90deg, #4D246E, #762D83);
+  color: #ffffff;
+  padding: 11px 0;
+}
+
+.top-header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.contact-info {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  font-size: 14px;
+}
+
+.contact-info span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 17px;
+}
+
+.social-icons a {
+  color: #ffffff;
+  font-size: 15px;
+  transition: 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #FFC857;
+  transform: translateY(-3px);
+}
+
+/* MAIN NAVBAR */
+.main-navbar {
+  width: 100%;
+  background: #ffffff;
+  padding: 15px 0;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.brand-name {
+  color: #762D83 !important;
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.brand-name span {
+  display: block;
+  color: #4D246E;
+  font-size: 11px;
+  letter-spacing: 4px;
+}
+
+.main-navbar .nav-link {
+  color: #333333;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 12px 13px !important;
+  transition: 0.3s ease;
+}
+
+.main-navbar .nav-link:hover,
+.main-navbar .nav-link.active {
+  color: #762D83;
+}
+
+.navbar-toggler {
+  border: 1px solid #762D83;
+}
+
+.navbar-toggler:focus {
+  box-shadow: 0 0 0 0.15rem rgba(118, 45, 131, 0.2);
+}
+
+/* RESPONSIVE */
+@media (max-width: 991px) {
+  .main-navbar .navbar-nav {
+    padding-top: 15px;
+  }
+
+  .main-navbar .nav-link {
+    padding: 10px 5px !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .top-header-content {
+    justify-content: center;
+  }
+
+  .brand .brand-name h4 {
+    font-size: 1.6rem;
+  }
+
+  .brand .brand-name span {
+    font-size: 0.65rem;
+    letter-spacing: 3px;
+  }
+
+  .contact-info {
+    flex-direction: column;
+    gap: 8px;
+    font-size: 12px;
+  }
+
+  .social-icons {
+    margin-top: 5px;
+  }
+
+  .brand-name {
+    font-size: 20px;
+  }
+}
+
+.navbar-logo {
+  width: 220px;
+  height: 70px;
+  object-fit: contain;
+  display: block;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand img {
+  width: 90px;
+  height: 75px;
+  object-fit: contain;
+}
+
+.brand-name h2 {
+  color: #762D83;
+  font-size: 23px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.brand-name span {
+  color: #333;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.custom-dropdown .dropdown-menu {
+  background: #1f3a64;
+  border: none;
+  border-radius: 0;
+  padding: 20px 30px;
+  min-width: 300px;
+}
+
+.custom-dropdown .dropdown-item {
+  color: #fff;
+  font-weight: 600;
+  padding: 18px 0;
+  border-bottom: 1px solid #3f9fd6;
+}
+
+.custom-dropdown .dropdown-menu li:last-child .dropdown-item {
+  border-bottom: none;
+}
+
+.custom-dropdown .dropdown-item:hover {
+  background: transparent;
+  color: #7ab51d;
+}
+
+.top-header .contact-info a,
+.top-header .contact-info a:visited {
+  color: #fff;
+  text-decoration: none;
+}
+
+.top-header .contact-info a:hover {
+  color: #7ab51d;
+  /* hover par green, na chahiye to #fff rakho */
+}
+
+.top-header .contact-info a svg {
+  color: #fff;
+  /* phone aur email ke icons bhi white */
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brand-logo {
+  width: 190px;
+  height: auto;
+  object-fit: contain;
+}
+
+.brand .brand-name h4 {
+  margin: 0;
+  font-family: "Nunito", "Poppins", sans-serif;
+  font-size: 2.2rem;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: 0;
+  text-transform: none;
+  /* capital me na badle */
+  color: #b02a6e;
+  /* magenta */
+  background: linear-gradient(90deg, #b02a6e 0%, #5b2a86 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.brand .brand-name span {
+  display: block;
+  margin-top: 6px;
+  font-family: "Nunito", "Poppins", sans-serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 4px;
+  color: #3d3d4d;
+  /* dark grey */
+}

@@ -1,0 +1,198 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+.nf {
+  font-family: "Poppins", sans-serif;
+  background: #1d1236;
+  color: #fff;
+}
+
+/* ===== Top (dark) ===== */
+.nf-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+  padding: 100px 70px 70px;
+}
+
+.nf-box {
+  padding-right: 50px;
+}
+
+.nf-box h3 {
+  margin: 0 0 30px;
+  font-size: 1.7rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+/* ----- Brand ----- */
+.nf-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
+  text-decoration: none;
+}
+
+.nf-brand img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  border-radius: 12px;
+  background: #fff;
+  padding: 3px;
+}
+
+.nf-brand-name h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  line-height: 1.1;
+  color: #fff;
+}
+
+.nf-brand-name span {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 3px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* ----- Address ----- */
+.nf-address {
+  margin: 0;
+  font-style: normal;
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.nf-address a {
+  color: rgba(255, 255, 255, 0.9);
+  text-decoration: none;
+}
+
+.nf-address a:hover {
+  color: #7ab51d;
+}
+
+/* ----- Link lists (2 columns) ----- */
+.nf-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px 0;
+}
+
+.nf-links a {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 1.1rem;
+  line-height: 1.45;
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.nf-links svg {
+  flex-shrink: 0;
+  margin-top: 7px;
+  font-size: 0.75rem;
+}
+
+.nf-links a:hover {
+  color: #7ab51d;
+}
+
+.nf a:focus-visible {
+  outline: 3px solid #7ab51d;
+  outline-offset: 3px;
+}
+
+/* ===== Bottom (light) ===== */
+.nf-bottom {
+  background: #f1f0f7;
+  color: #12295a;
+}
+
+.nf-bottom-inner {
+  padding: 40px 70px;
+  border-bottom: 1px solid #dcd9ea;
+}
+
+.nf-bottom-inner p {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.nf-copy {
+  color: #7ab51d;
+}
+
+.nf-social {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px 60px;
+  padding: 30px 20px;
+}
+
+.nf-social a {
+  font-size: 1.15rem;
+  color: #12295a;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.nf-social a:hover {
+  color: #7ab51d;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 992px) {
+  .nf-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 50px 20px;
+    padding: 90px 40px 60px;
+  }
+  .nf-container .nf-box:first-child {
+    grid-column: 1 / -1;
+  }
+  .nf-bottom-inner {
+    padding: 30px 40px;
+  }
+}
+
+@media (max-width: 576px) {
+  .nf-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding: 60px 20px 40px;
+  }
+  .nf-box {
+    padding-right: 0;
+  }
+  .nf-bottom-inner {
+    padding: 24px 20px;
+  }
+  .nf-box h3 {
+    font-size: 1.4rem;
+    margin-bottom: 22px;
+  }
+  .nf-social {
+    gap: 16px 28px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nf-links a,
+  .nf-social a {
+    transition: none;
+  }
+}

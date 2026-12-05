@@ -1,0 +1,147 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+.ad-page {
+  --ad-purple: #4b2e83;
+  --ad-purple-dark: #2a1a4d;
+  --ad-green: #7ab51d;
+  --ad-text: #12295a;
+  --ad-muted: #5b5b72;
+
+  font-family: "Poppins", sans-serif;
+  background: #fff;
+  color: var(--ad-text);
+}
+
+/* ===== Banner ===== */
+.ad-banner {
+  min-height: 280px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, rgba(42, 26, 77, 0.97), rgba(75, 46, 131, 0.88));
+}
+
+.ad-banner h1 {
+  font-size: clamp(2rem, 5vw, 3.6rem);
+  font-weight: 600;
+  margin: 0 0 10px;
+}
+
+.ad-banner p {
+  font-size: 1.1rem;
+  margin: 0;
+  opacity: 0.9;
+}
+
+.ad-banner a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.ad-banner a:hover {
+  text-decoration: underline;
+}
+
+/* ===== About text ===== */
+.ad-content {
+  padding: 80px 15px 70px;
+}
+
+.ad-photo {
+  display: block;
+  width: 100%;
+  max-width: 380px;
+  margin: 0 auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 12px;
+  background: #e4e0f0;
+  box-shadow: 0 14px 34px rgba(42, 26, 77, 0.18);
+}
+
+.ad-title {
+  font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+  font-weight: 600;
+  color: var(--ad-text);
+  margin: 0;
+}
+
+.ad-line {
+  width: 80px;
+  height: 4px;
+  background: var(--ad-green);
+  border-radius: 2px;
+  margin: 16px 0 26px;
+}
+
+.ad-text {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: var(--ad-muted);
+  margin-bottom: 18px;
+  max-width: 75ch;
+}
+
+/* ===== Info cards ===== */
+.ad-cards-wrap {
+  padding: 20px 0 0;
+  background: linear-gradient(to bottom, #fff 0, #fff 50%, #1d1236 50%, #1d1236 100%);
+}
+
+.ad-card {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  height: 100%;
+  min-height: 220px;
+  padding: 40px;
+  background: #fff;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+}
+
+.ad-card-icon {
+  font-size: 4rem;
+  color: var(--ad-purple);
+  flex-shrink: 0;
+}
+
+.ad-card h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--ad-text);
+  margin: 0 0 10px;
+}
+
+.ad-readmore {
+  font-size: 1.25rem;
+  color: var(--ad-green);
+  text-decoration: none;
+}
+
+.ad-readmore:hover {
+  color: #5f9114;
+  text-decoration: underline;
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 768px) {
+  .ad-banner {
+    min-height: 200px;
+  }
+  .ad-content {
+    padding: 50px 12px 40px;
+  }
+  .ad-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 20px;
+    gap: 14px;
+  }
+  .ad-card h3 {
+    font-size: 1.25rem;
+  }
+}
